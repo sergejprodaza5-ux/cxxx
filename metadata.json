@@ -1,0 +1,6 @@
+{
+  "name": "Iron Ridge: Artillery Command",
+  "description": "A 3D tactical artillery and frontline defense game built with Three.js, procedural PBR textures, ballistic arcs, and escalating assault waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
